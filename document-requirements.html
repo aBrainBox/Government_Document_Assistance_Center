@@ -97,8 +97,7 @@
                 <button id="rtl-toggle" class="!hidden xl:!inline-flex p-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-blue-400 focus:outline-none">
                     <i class="fas fa-right-left w-6 h-6 flex items-center justify-center"></i>
                 </button>
-                <a href="bookappointment.html" class="!hidden xl:!inline-flex cta-button border-2 border-primary text-primary hover:bg-primary hover:text-white dark:border-blue-400 dark:text-blue-400 dark:hover:bg-blue-400 dark:hover:text-slate-900 !h-10 text-sm">Book Appointment</a>
-                <a href="login.html" class="!hidden xl:!inline-flex cta-button bg-primary text-white hover:bg-blue-800 dark:bg-blue-400 dark:text-slate-900 dark:hover:bg-blue-300 !h-10 text-sm">Login</a>
+                <a href="bookappointment.html" class="!hidden xl:!inline-flex cta-button bg-primary text-white hover:bg-blue-800 dark:bg-blue-400 dark:text-slate-900 dark:hover:bg-blue-300 !h-10 text-sm">Book Appointment</a>
                 <!-- Mobile Menu Button -->
                 <button type="button" id="mobile-menu-btn" class="xl:hidden w-11 h-11 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg cursor-pointer transition-colors focus:outline-none" aria-label="Open Mobile Menu">
                     <i class="fas fa-bars text-xl"></i>
@@ -150,8 +149,7 @@
                                 <i class="fas fa-right-left text-xl"></i>
                             </button>
                         </div>
-                        <a href="bookappointment.html" class="cta-button border-2 border-primary text-primary hover:bg-primary hover:text-white dark:border-blue-400 dark:text-blue-400 dark:hover:bg-blue-400 dark:hover:text-slate-900 text-center py-3 rounded-lg font-medium block mb-4">Book Appointment</a>
-                        <a href="login.html" class="cta-button bg-primary text-white hover:bg-blue-800 dark:bg-blue-400 dark:text-slate-900 dark:hover:bg-blue-300 text-center py-3 rounded-lg font-medium block">Login</a>
+                        <a href="bookappointment.html" class="cta-button bg-primary text-white hover:bg-blue-800 dark:bg-blue-400 dark:text-slate-900 dark:hover:bg-blue-300 text-center py-3 rounded-lg font-medium block mb-4">Book Appointment</a>
                     </div>
                 </div>
                 
@@ -163,7 +161,7 @@
 
     
     <!-- SECTION 1: HERO -->
-    <section class="py-24 bg-primary bg-[url('assets/images/hero_bg_document.svg')] bg-cover bg-center bg-no-repeat bg-blend-overlay text-white relative hero-section flex items-center justify-center overflow-hidden">
+    <section class="py-12 md:py-0 bg-primary bg-[url('assets/images/hero_bg_document.svg')] bg-cover bg-center bg-no-repeat bg-blend-overlay text-white relative hero-section flex items-center justify-center overflow-hidden min-h-[350px]">
         <div class="absolute inset-0 z-0">
              <div class="absolute w-full h-full bg-[radial-gradient(circle_at_20%_30%,rgba(255,255,255,0.1),transparent_50%)]"></div>
         </div>
@@ -237,35 +235,15 @@
                     <!-- The 3D Document Container -->
                     <div class="relative w-80 h-[400px] mx-auto group transform-style-3d hover:rotate-y-[10deg] hover:rotate-x-[5deg] transition-transform duration-700 ease-out">
                         <!-- Document Base -->
-                        <div class="absolute inset-0 bg-white dark:bg-slate-800 rounded-lg shadow-2xl border border-slate-200 dark:border-slate-700 p-6 flex flex-col gap-4 overflow-hidden">
-                            <!-- Placeholder content -->
-                            <div class="flex justify-between items-start border-b border-slate-100 dark:border-slate-700 pb-4">
-                                <div class="w-16 h-16 bg-slate-200 dark:bg-slate-700 rounded-md"></div>
-                                <div class="w-12 h-4 bg-slate-200 dark:bg-slate-700 rounded-sm"></div>
-                            </div>
-                            <div class="w-3/4 h-4 bg-slate-200 dark:bg-slate-700 rounded-sm mt-4"></div>
-                            <div class="w-full h-4 bg-slate-200 dark:bg-slate-700 rounded-sm mt-2"></div>
-                            <div class="w-5/6 h-4 bg-slate-200 dark:bg-slate-700 rounded-sm mt-2"></div>
-                            <div class="mt-auto flex gap-4 pt-4 border-t border-slate-100 dark:border-slate-700">
-                                <div class="w-16 h-16 bg-slate-200 dark:bg-slate-700 rounded-full shrink-0"></div>
-                                <div class="flex-1 flex flex-col justify-center gap-2">
-                                    <div class="w-full h-3 bg-slate-200 dark:bg-slate-700 rounded-sm"></div>
-                                    <div class="w-2/3 h-3 bg-slate-200 dark:bg-slate-700 rounded-sm"></div>
-                                </div>
-                            </div>
+                        <!-- Generated AI Scan Image -->
+                        <div class="absolute inset-0 bg-slate-100 dark:bg-slate-800 rounded-lg shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden flex items-center justify-center">
+                            <img src="assets/images/ai_document_scan.jpg" alt="AI Pre-Check Engine Scanning Document" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
                             
                             <!-- The Scan Line (Appears on hover) -->
-                            <div class="absolute top-0 left-0 w-full h-[5px] bg-emerald-400 shadow-[0_0_15px_#34d399] opacity-0 group-hover:opacity-100 group-hover:animate-[scanDown_2.5s_ease-in-out_infinite] z-20">
+                            <div class="absolute top-0 left-0 w-full h-[5px] bg-emerald-400 shadow-[0_0_15px_#34d399] opacity-0 group-hover:opacity-100 group-hover:animate-[scanDown_2.5s_ease-in-out_infinite] z-20 pointer-events-none">
                                 <!-- Scan flare -->
-                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-emerald-400/30 blur-md rounded-full"></div>
-                                <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-b from-emerald-400/20 to-transparent"></div>
-                            </div>
-                            
-                            <!-- Approved Stamp (Fades in after 1s on hover) -->
-                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-[1s] z-30 pointer-events-none">
-                                <div class="border-[6px] border-emerald-500 text-emerald-500 font-bold text-3xl uppercase tracking-widest px-6 py-3 rounded-lg transform -rotate-12 group-hover:animate-[stampIn_0.4s_ease-out_1s_both] bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm shadow-xl">
-                                    VERIFIED
-                                </div>
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-emerald-400/50 blur-md rounded-full"></div>
+                                <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-b from-emerald-400/30 to-transparent"></div>
                             </div>
                         </div>
                     </div>
@@ -308,30 +286,36 @@
 
                 <!-- Node 1: User -->
                 <div class="relative z-20 flex flex-col items-center group">
-                    <div class="w-16 h-16 sm:w-20 sm:h-20 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-lg flex items-center justify-center mb-4 group-hover:-translate-y-2 transition-transform duration-300 bg-white">
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-lg flex items-center justify-center group-hover:-translate-y-2 transition-transform duration-300 bg-white">
                         <i class="fas fa-mobile-screen-button text-2xl sm:text-3xl text-slate-400 group-hover:text-primary transition-colors"></i>
                     </div>
-                    <span class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Your Device</span>
-                    <span class="text-[10px] sm:text-xs text-slate-500">Encrypted Upload</span>
+                    <div class="absolute top-full mt-4 flex flex-col items-center text-center left-1/2 -translate-x-1/2 whitespace-nowrap">
+                        <span class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Your Device</span>
+                        <span class="text-[10px] sm:text-xs text-slate-500">Encrypted Upload</span>
+                    </div>
                 </div>
                 
                 <!-- Node 2: DocAssist Hub -->
                 <div class="relative z-20 flex flex-col items-center group">
-                    <div class="w-20 h-20 sm:w-24 sm:h-24 bg-primary rounded-full shadow-[0_0_30px_rgba(0,51,102,0.4)] flex items-center justify-center mb-4 text-white relative">
+                    <div class="w-20 h-20 sm:w-24 sm:h-24 bg-primary rounded-full shadow-[0_0_30px_rgba(0,51,102,0.4)] flex items-center justify-center text-white relative">
                         <div class="absolute inset-0 bg-blue-400 rounded-full animate-ping opacity-20"></div>
                         <i class="fas fa-shield-halved text-3xl sm:text-4xl relative z-10"></i>
                     </div>
-                    <span class="font-bold text-primary dark:text-blue-400 text-sm sm:text-base">DocAssist Vault</span>
-                    <span class="text-[10px] sm:text-xs text-slate-500">Processing & Pre-Check</span>
+                    <div class="absolute top-full mt-4 flex flex-col items-center text-center left-1/2 -translate-x-1/2 whitespace-nowrap">
+                        <span class="font-bold text-primary dark:text-blue-400 text-sm sm:text-base">DocAssist Vault</span>
+                        <span class="text-[10px] sm:text-xs text-slate-500">Processing & Pre-Check</span>
+                    </div>
                 </div>
                 
                 <!-- Node 3: Government -->
                 <div class="relative z-20 flex flex-col items-center group">
-                    <div class="w-16 h-16 sm:w-20 sm:h-20 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-lg flex items-center justify-center mb-4 group-hover:-translate-y-2 transition-transform duration-300 bg-white">
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-lg flex items-center justify-center group-hover:-translate-y-2 transition-transform duration-300 bg-white">
                         <i class="fas fa-building-columns text-2xl sm:text-3xl text-emerald-500"></i>
                     </div>
-                    <span class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Gov Portal</span>
-                    <span class="text-[10px] sm:text-xs text-slate-500">Official Submission</span>
+                    <div class="absolute top-full mt-4 flex flex-col items-center text-center left-1/2 -translate-x-1/2 whitespace-nowrap">
+                        <span class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Gov Portal</span>
+                        <span class="text-[10px] sm:text-xs text-slate-500">Official Submission</span>
+                    </div>
                 </div>
             </div>
         </div>
